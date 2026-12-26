@@ -49,4 +49,4 @@ node scripts/test/run-plugins.mjs
 
 The test validates every manifest, renders every command for macOS, Linux and Windows, checks every
 script parses, and then runs the plugins whose tools exist on the computer running the test.
-For a brand-new plugin, [PLUGIN_PROMPT.md](../PLUGIN_PROMPT.md) lets an LLM write one for you.
+For a brand-new plugin, give [APP_GUIDE.md](https://github.com/school497/easyserver/blob/main/APP_GUIDE.md) to an AI agent.
